@@ -10,7 +10,7 @@
 ## Project Logs
 
 1. 1st week [Initiate the project]
-   * 01/18/20: --Initiate the project.--
+   * 01/18/20: ~~Initiate the project.~~
    * 01/19/20: Initiate frontend/backend structure.
    * 01/20/20: Design modules.
 1. 2nd week [Design the project]
