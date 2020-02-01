@@ -14,6 +14,8 @@
    * 01/19/20: ~~Initiate frontend/backend structure.~~
    * 01/20/20: ~~Design modules.~~
 1. 2nd week [Design the project]
-   * 01/25/20: Design backend modules
-   * 01/26/20: Design frontend modules
+   * 01/25/20: ~~Design backend modules~~
+   * 01/26/20: ~~Design frontend modules~~
 1. 3rd week
+   * 02/01/20: Investigate Rust
+   * 02/02/20: Define classes for Backend
