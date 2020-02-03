@@ -17,5 +17,5 @@
    * 01/25/20: ~~Design backend modules~~
    * 01/26/20: ~~Design frontend modules~~
 1. 3rd week
-   * 02/01/20: Investigate Rust
-   * 02/02/20: Define classes for Backend
+   * 02/01/20: ~~Investigate Rust~~
+   * 02/02/20: ~~Investigate Rust~~
